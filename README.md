@@ -1,33 +1,19 @@
-### Hi, I'm Deepanshu (Gyroo) 👋
+<p align="center">
+  <picture><source media="(max-width: 600px)" srcset="assets/m/banner.svg"><img src="assets/banner.svg" width="760" alt="I put a robot in your MacBook's notch. Deepanshu (gyroo), 2nd-year CSE student, open to internships. I build on-device AI tools and native Apple apps."></picture>
+</p>
 
-2nd-year CSE student from India. I build **on-device AI and native Apple apps**: Swift, local models, nothing sent to the cloud.
+<p align="center">
+  <a href="https://github.com/gyroo-nyo/Nova"><picture><source media="(max-width: 600px)" srcset="assets/m/row-nova.svg"><img src="assets/row-nova.svg" width="760" alt="Nova: a voice assistant robot in the notch. Swift 6, on-device, CI on every push."></picture></a>
+  <a href="https://github.com/gyroo-nyo/Nova"><img src="nova-moods.gif" width="560" alt="Nova's moods: grooving, listening, thinking, panicking on his laptop, thumbs up, oops, a wink, gaming, a movie night and asleep"></a>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/gyroo-nyo/playtest-lens"><picture><source media="(max-width: 600px)" srcset="assets/m/row-lens.svg"><img src="assets/row-lens.svg" width="760" alt="Playtest Lens: a dashcam for mobile game testers. Python, with a Windows installer."></picture></a><br>
+  <a href="https://github.com/gyroo-nyo/questline"><picture><source media="(max-width: 600px)" srcset="assets/m/row-rook.svg"><img src="assets/row-rook.svg" width="760" alt="Rook: a 3D crow that plans your day from your Obsidian notes. SwiftUI and SceneKit."></picture></a><br>
+  <a href="https://gyroo-nyo.github.io"><picture><source media="(max-width: 600px)" srcset="assets/m/row-zine.svg"><img src="assets/row-zine.svg" width="760" alt="The whole zine: every project with its films, at gyroo-nyo.github.io"></picture></a>
+</p>
 
-###  [Nova](https://github.com/gyroo-nyo/Nova): a tiny robot in your MacBook's notch
-
-
-
-<a href="https://github.com/gyroo-nyo/Nova"><img src="nova-moods.gif" width="560" alt="Nova's moods: grooving, listening, thinking, panicking on his laptop, thumbs up, oops, a wink, gaming, a movie night and asleep"></a>
-
-A voice assistant for developers. Say **"Hey Nova"** in English or Hinglish and it plays music, searches, opens apps and games, and explains or fixes the code on your screen. Fully on-device, with no API keys. The robot is the whole UI: he grooves, listens, panics on a tiny laptop, games on his sofa, and naps when your Mac sleeps.
-
-- **Speech:** Apple SpeechAnalyzer for the wake word and live text, WhisperKit for Hinglish transcripts
-- **Brains:** Apple Foundation Models for chat, a local `qwen2.5-coder` (Ollama) for code help
-- **Built with:** Swift 6 strict concurrency, SwiftUI + AppKit, Accessibility APIs, 159 unit tests, CI on every push
-
----
-
-###  What I work with
-
-**Swift · SwiftUI · Python · C++ · scikit-learn · Git · Linux**
-
-###  Right now
-
-- Learning more of Swift and macOS/iOS internals
-- Solving DSA in C++ (NeetCode roadmap)
-- **Open to internships** in iOS/macOS and on-device AI
-
-###  Reach me
-
-[LinkedIn](https://www.linkedin.com/in/deepanshu-singh-baghel) · [deepanshubaghel2410@gmail.com](mailto:deepanshubaghel2410@gmail.com)
+<p align="center">
+  Swift · SwiftUI · Python · C++ · on-device models<br>
+  <a href="https://www.linkedin.com/in/deepanshu-singh-baghel">LinkedIn</a> · <a href="mailto:deepanshubaghel2410@gmail.com">deepanshubaghel2410@gmail.com</a>
+</p>
