@@ -45,7 +45,7 @@ const rows = [
   ["nova", "Nova", 69, "#f5b43c", ["a voice assistant robot in the notch.", "Swift 6, on-device, CI on every push"], "github.com/gyroo-nyo/Nova"],
   ["lens", "Playtest Lens", 175, "#6a82ff", ["a dashcam for mobile game testers.", "Python, with a Windows installer"], "github.com/gyroo-nyo/playtest-lens"],
   ["rook", "Rook", 64, "#b3202a", ["a 3D crow that plans your day from", "your Obsidian notes. SwiftUI + SceneKit"], "github.com/gyroo-nyo/questline"],
-  ["zine", "The whole zine", 196, "#2dd4bf", ["every project with its films,", "in one page"], "gyroo-nyo.github.io"],
+  ["zine", "The whole zine", 196, "#2dd4bf", ["every project with its films,", "in one page"], "gyroo.dev"],
 ];
 rows.forEach(([f, name, tw, c, [l1, l2], url], i) => {
   const hl = mark(34, 26, tw + 12, 30, c, 0.3 + i * 0.12).replace(`fill="${c}"`, `fill="${c}" fill-opacity="0.55"`);

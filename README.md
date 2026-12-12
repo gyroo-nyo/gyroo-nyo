@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/gyroo-nyo/playtest-lens"><picture><source media="(max-width: 600px)" srcset="assets/m/row-lens.svg"><img src="assets/row-lens.svg" width="760" alt="Playtest Lens: a dashcam for mobile game testers. Python, with a Windows installer."></picture></a><br>
   <a href="https://github.com/gyroo-nyo/questline"><picture><source media="(max-width: 600px)" srcset="assets/m/row-rook.svg"><img src="assets/row-rook.svg" width="760" alt="Rook: a 3D crow that plans your day from your Obsidian notes. SwiftUI and SceneKit."></picture></a><br>
-  <a href="https://gyroo-nyo.github.io"><picture><source media="(max-width: 600px)" srcset="assets/m/row-zine.svg"><img src="assets/row-zine.svg" width="760" alt="The whole zine: every project with its films, at gyroo-nyo.github.io"></picture></a>
+  <a href="https://gyroo.dev"><picture><source media="(max-width: 600px)" srcset="assets/m/row-zine.svg"><img src="assets/row-zine.svg" width="760" alt="The whole zine: every project with its films, at gyroo.dev"></picture></a>
 </p>
 
 <p align="center">
